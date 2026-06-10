@@ -76,6 +76,10 @@ body::before {
 .btn--sm { padding: 12px 20px; font-size: 13px; }
 .btn--primary { background: var(--accent); color: var(--inv); }
 .btn--primary:hover { background: #c14127; transform: translateY(-1px); }
+.btn--disabled {
+  background: rgba(26,26,26,0.07); color: var(--muted);
+  border-color: rgba(26,26,26,0.10); cursor: default; pointer-events: none;
+}
 .btn--ghost, .btn--ghost-dark {
   background: transparent; color: var(--fg);
   border-color: rgba(26,26,26,0.22);
